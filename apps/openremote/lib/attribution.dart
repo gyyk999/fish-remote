@@ -139,7 +139,7 @@ class _Licenses extends StatelessWidget {
             : theme.iconButtonTheme,
       ),
       child: LicensePage(
-        applicationName: 'OpenRemote',
+        applicationName: 'FishRemote 小鱼远控',
         applicationIcon: const ORBrandMark(size: 48),
         applicationLegalese:
             '$attributionCopyright\n$licenseDisplayName\n$sourceUrl${kIsWeb ? '\n\n${S.of(context).webFontNotice}' : ''}',

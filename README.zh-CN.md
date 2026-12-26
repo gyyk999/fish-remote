@@ -1,3 +1,9 @@
+# 小鱼远控 · FishRemote
+
+> 本仓库是 [pepedd864/open-remote](https://github.com/pepedd864/open-remote) 的 fork，遵循 GPL-3.0-only，原作者版权声明保留在 LICENSE、NOTICE 及各源码文件头。
+> 与上游的区别：应用名改为「小鱼远控 / FishRemote」，安卓包名 `com.evan.fishremote`；自动更新已关闭（更新源为空，已去掉安卓装包权限）；构建时不注入任何默认服务器，默认服务器为空。原 README 见下。
+
+---
 <p align="center">
   <img src="packages/openremote_ui/assets/brand/mark.png" width="88" alt="OpenRemote 图标">
 </p>

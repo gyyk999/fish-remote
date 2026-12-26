@@ -14,12 +14,8 @@ import 'logging/update_events.dart';
 
 /// Copies of one signed feed. Keep in step with internal/appupdate/feed.go.
 /// GitHub is often unreachable in mainland China, where the others work.
-final updateFeedUris = [
-  'https://cnb.cool/openremote-app/open-remote-release/-/git/raw/main/update-feed.signed.json',
-  'https://cdn.jsdelivr.net/gh/pepedd864/open-remote-releases@master/.github/update-feed.signed.json',
-  'https://fastly.jsdelivr.net/gh/pepedd864/open-remote-releases@master/.github/update-feed.signed.json',
-  'https://raw.githubusercontent.com/pepedd864/open-remote-releases/master/.github/update-feed.signed.json',
-].map(Uri.parse).toList();
+/// FishRemote fork: automatic updates disabled, no update feed.
+final updateFeedUris = <Uri>[];
 
 /// Ed25519. The private half signs the feed when a release is published.
 const updateFeedKey = 'FtTtuAe3iF7a6MuVQ0gmmSSure4MQEf5+ib/I1haIEQ=';
