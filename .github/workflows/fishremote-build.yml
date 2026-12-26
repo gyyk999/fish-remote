@@ -141,7 +141,9 @@ jobs:
           flutter build windows --release --no-pub
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
           Set-Location $env:GITHUB_WORKSPACE
-          $rel = Get-ChildItem -Recurse -Directory apps/openremote/build/windows | Where-Object { $_.Name -eq 'Release' } | Select-Object -First 1
+          $exe = Get-ChildItem -Recurse -Filter FishRemote.exe apps/openremote/build/windows | Select-Object -First 1
+          if (-not $exe) { Get-ChildItem -Recurse -Filter *.exe apps/openremote/build/windows | Select-Object FullName; throw 'FishRemote.exe not found' }
+          $rel = $exe.Directory
           Write-Host "Release dir: $($rel.FullName)"
           Get-ChildItem $rel.FullName | Select-Object Name
           Compress-Archive -Path "$($rel.FullName)/*" -DestinationPath FishRemote-windows-x64.zip
